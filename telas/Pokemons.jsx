@@ -22,12 +22,12 @@ export default function Pokemons({navigation}){
                 <Cartao 
                     nome={"Charmander"}
                     imagem={require("../imagens/charmander.png")}
-                    onPress={()=>{navigation.navigate("Bulbassauro")}}
+                    onPress={()=>{navigation.navigate("Charmander")}}
                 />
                 <Cartao 
                     nome={"Squirtle"}
                     imagem={require("../imagens/Squirtle.png")}
-                    onPress={()=>{navigation.navigate("Bulbassauro")}}
+                    onPress={()=>{navigation.navigate("Squirtle")}}
                 />
                 <Cartao 
                     nome={"Zubat"}
